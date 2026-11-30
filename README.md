@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![rank](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/janiyabautista613/fortune-one-breath/rank.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
+[![reward](https://make.fun/badge/u-carbon-forge-fortune-in-one-breath-c5dd8626/janiyabautista613/fortune-one-breath/reward.svg)](https://make.fun/bounty/u-carbon-forge-fortune-in-one-breath-c5dd8626)
+
 # Fortune in One Breath
 
 A one-line fortune for a person living in 2026, written for the
