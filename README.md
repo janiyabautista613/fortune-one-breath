@@ -6,7 +6,11 @@ A one-line fortune for a person living in 2026, written for the
 
 ## The fortune
 
-> The screen will wait, but the people beside you will not — look up.
+> The feed scrolls on without you — the people beside you won't, so look up.
+
+The wisdom is the reversal of FOMO: your absence changes nothing online,
+so there is nothing to miss — while the people beside you genuinely need
+you present. One image, one contrast, one piece of counsel: look up.
 
 ## How it works
 
